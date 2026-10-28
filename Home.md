@@ -1,36 +1,27 @@
-# SMPplugin
+# ⚔️ SMPplugin — Wiki
 
-Plugin **Paper** pour serveur SMP qui ajoute un système de **perks** : des items craftables que l'on applique sur une armure, une arme ou un outil via la **table de forge**. Chaque équipement possède un nombre limité d'**emplacements (slots)** de perks, extensible avec un item dédié. Les perks peuvent avoir des **niveaux**, un **cooldown**, des **bonus et des malus**, le tout configurable en YAML.
+Bienvenue sur la documentation de **SMPplugin**, un plugin **Paper** qui ajoute un système de **perks** craftables à appliquer sur armures, armes et outils.
 
-- **Package racine** : `fr.antidino.smp`
-- **Groupe / artefact Maven** : `fr.antidino.smp:smpplugin:1.0-SNAPSHOT`
-- **Classe principale** : `fr.antidino.smp.CorePlugin`
-- **Langue des messages en jeu** : français (format MiniMessage)
+![Codex](https://raw.githubusercontent.com/Antidino72/SMPplugin/master/docs/screenshoot/codex-main.png)
 
----
-<div align="center">
-  <a href="#codex-main">
-    <img src="https://github.com/Antidino72/SMPplugin/blob/master/docs/screenshoot/codex-main.png" width="40%" alt="Menu Codex Principal">
-  </a>
-  <a href="#codex-craft">
-    <img src="https://github.com/Antidino72/SMPplugin/blob/master/docs/screenshoot/codex-craft.png" width="40%" alt="Interface de Craft">
-  </a>
-  <br>
-  <sub><b>Menu Principal</b> &nbsp;&bull;&nbsp; <b>Interface de Craft</b></sub>
-</div>
+## 🧭 Par où commencer ?
 
-## Sommaire
+| Je veux… | Page |
+|---|---|
+| Installer le plugin sur mon serveur | [[Installation]] |
+| Comprendre comment jouer | [[Premiers pas]] |
+| Connaître les commandes | [[Commandes et permissions]] |
+| Voir tous les perks | [[Perks]] |
+| Comprendre les raretés | [[Raretes]] |
+| Modifier la configuration | [[Configuration]] |
+| Créer mon propre perk | [[Creer un perk]] |
+| Comprendre le code | [[Architecture]] |
+| Voir la base de données | [[Base de donnees]] |
+| Résoudre un problème | [[FAQ]] |
 
-1. [Fonctionnalités](#fonctionnalités)
-2. [Prérequis](#prérequis)
-3. [Compiler le plugin](#compiler-le-plugin)
-4. [Installer et lancer sur un serveur](#installer-et-lancer-sur-un-serveur)
-5. [Commandes et permissions](#commandes-et-permissions)
-6. [Comment jouer avec les perks](#comment-jouer-avec-les-perks)
-7. [Liste des perks](#liste-des-perks)
-8. [Configuration](#configuration)
-9. [Stack technique](#stack-technique)
-10. [Architecture du code](#architecture-du-code)
-11. [Guide développeur](#guide-développeur)
-12. [Base de données](#base-de-données)
-13. [Points d'attention connus](#points-dattention-connus)
+## 📌 Infos clés
+
+- **Serveur** : Paper 26.3+ (pas Spigot / CraftBukkit)
+- **Java** : 25
+- **Package** : `fr.antidino.smp` — classe principale `CorePlugin`
+- **Langues** : `fr_FR`, `en_US`, `de_DE`, `es_ES`
