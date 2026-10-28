@@ -10,7 +10,7 @@ Plugin **Paper** pour serveur SMP qui ajoute un système de **perks** : des item
 ---
 <div align="center">
   <a href="#codex-main">
-    <img src="./docs/screenshoot/codex-main.png" width="40%" alt="Menu Codex Principal">
+    <img src="https://github.com/Antidino72/SMPplugin/blob/master/docs/screenshoot/codex-main.png" width="40%" alt="Menu Codex Principal">
   </a>
   <a href="#codex-craft">
     <img src="./docs/screenshoot/codex-craft.png" width="40%" alt="Interface de Craft">
